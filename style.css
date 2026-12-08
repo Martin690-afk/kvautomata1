@@ -1,0 +1,96 @@
+body {
+    font-family: Arial;
+    background-color: #eeeeee;
+    margin: 0;
+    color: #333;
+}
+
+header {
+    background-color: #543b2d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+main {
+    width: 90%;
+    margin: 30px auto;
+}
+
+.coffees {
+    display: flex;
+    gap: 15px;
+}
+
+.coffee {
+    background-color: white;
+    padding: 20px;
+    text-align: center;
+    flex: 1;
+    border: 1px solid #ccc;
+}
+
+.coffee-img {
+    font-size: 40px;
+}
+
+.sizes {
+    margin-top: 15px;
+}
+
+.sizes input {
+    display: none;
+}
+
+.sizes label {
+    padding: 7px 10px;
+    border: 1px solid gray;
+    cursor: pointer;
+}
+
+.sizes input:checked + label {
+    background-color: #543b2d;
+    color: white;
+}
+
+.payment {
+    background-color: white;
+    padding: 20px;
+    margin: 25px auto;
+    max-width: 400px;
+}
+
+.payment input {
+    width: 95%;
+    padding: 8px;
+    margin: 10px 0;
+}
+
+.payment button {
+    width: 100%;
+    padding: 10px;
+    background-color: #543b2d;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+
+
+@media (max-width: 600px) {
+    .coffees {
+        flex-direction: column;
+    }
+}
+.result {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #f5e6d3;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.result h3 {
+    margin: 10px 0;
+    color: #4b2e1e;
+}

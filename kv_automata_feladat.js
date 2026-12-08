@@ -1,0 +1,48 @@
+//Feladatleírás:
+
+//Egy kávéautomata vezérlőprogramját készítjük el. A felhasználó megad egy italkódot az italKod változóban, a programnak pedig a switch utasítás segítségével ki kell írnia a konzolra (console.log()), hogy melyik ital készül el, és mennyibe kerül.
+//
+//Emlékeztető a switch felépítéséhez:
+//
+//A switch (valtozo) zárójelébe kerül a vizsgált változó.
+//
+//Minden lehetséges értéket a case "ertek": sorral vizsgálunk (figyelj a kettőspontra!).
+//
+//Minden ág végére break; utasítást teszünk, hogy a program ne fusson tovább a következő case ágra.
+//
+//Ha egyik érték sem egyezik, a default: ág fut le.
+//
+//Instrukciók (egészítsd ki az alábbi kódsablont a megjegyzések alapján):
+//
+//Add át az italKod változót a switch utasításnak!
+//
+//Egészítsd ki a "K1" ágat úgy, hogy kiírja: "Espresso - 450 Ft", majd zárd le az ágat!
+//
+//Készítsd el a "K2" ágat ("Cappuccino - 650 Ft") és a "T1" ágat ("Zöld tea - 400 Ft") is ugyanilyen logika alapján!
+//
+//Írd meg a default ágat, amely bármilyen más kód esetén kiírja: "Érvénytelen italkód!".
+
+let italKod = "K2";
+
+switch (italKod) {
+  case "K1":
+    console.log("Espresso - 450 Ft");
+    break;
+
+  case "K2":
+    console.log("Cappuccino - 650 Ft");
+    break;
+
+  case "T1":
+    console.log("Zöld tea - 400 Ft");
+    break;
+
+  default:
+    console.log("Érvénytelen italkód!");
+}
+
+
+
+
+
+
